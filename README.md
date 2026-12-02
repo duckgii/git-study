@@ -11,6 +11,106 @@
 
 > 2024년 3월 [Learn Git Branching](https://learngitbranching.js.org/?locale=ko)을 풀면서 단계마다 배운 명령어를 정리했습니다. 원격 저장소 첫 단계까지 진행했습니다.
 
+## 노트를 따라 직접 해 보기
+
+이 저장소에는 실행할 코드가 없습니다. 노트의 명령어는 모두 [Learn Git Branching](https://learngitbranching.js.org/?locale=ko) 사이트에서 직접 입력해 볼 수 있습니다. 설치할 것은 없고 브라우저만 있으면 됩니다. 아래는 사이트에 처음 들어가서 첫 레벨을 통과하기까지 실제로 진행한 화면입니다.
+
+### 1단계. 사이트 열기
+
+[https://learngitbranching.js.org/?locale=ko](https://learngitbranching.js.org/?locale=ko)에 들어가면 한국어 환영 창이 뜹니다. 초록 화살표를 눌러 넘깁니다.
+
+<img src="https://github.com/user-attachments/assets/a45db775-f775-4790-90f0-f8a0738bc622" width="760" alt="환영 창">
+
+연습할 수 있는 git 명령어 목록이 나옵니다. 계속 초록 화살표를 누릅니다.
+
+<img src="https://github.com/user-attachments/assets/8b913cd5-ca54-480d-8612-e6cf9e972086" width="760" alt="사용 가능한 명령어">
+
+### 2단계. 레벨 고르기
+
+레벨 선택 창이 뜹니다. **메인** 탭이 노트의 1~4단계, **원격** 탭이 노트의 원격 저장소 부분에 해당합니다. 처음이라면 `git 기본`의 **1**번을 누릅니다. 창을 닫았다가 다시 열고 싶으면 왼쪽 터미널에 `levels`를 입력합니다.
+
+<img src="https://github.com/user-attachments/assets/1d39ee8b-a1b8-4edd-9696-4b07489f92e8" width="760" alt="레벨 선택 창">
+
+| 노트 | 사이트 레벨 |
+|:--|:--|
+| [1단계 기본기](#1단계-기본기) | 메인 › git 기본 |
+| [2단계 이동과 되돌리기](#2단계-이동과-되돌리기) | 메인 › 다음 단계로 |
+| [3단계 작업 옮기기](#3단계-작업-옮기기) | 메인 › 코드 이리저리 옮기기 |
+| [4단계 잡기술](#4단계-잡기술) | 메인 › 종합선물세트 |
+| [원격 저장소](#원격-저장소) | 원격 › Push & Pull |
+
+<img src="https://github.com/user-attachments/assets/1ef32719-addf-4da7-802a-ee645702e3f2" width="760" alt="원격 탭 레벨 목록">
+
+### 3단계. 설명 읽기
+
+레벨을 고르면 개념 설명이 먼저 나옵니다. 초록 화살표로 넘기면서 읽습니다.
+
+<img src="https://github.com/user-attachments/assets/deb05d07-6d05-4780-ba0f-90a30730c727" width="760" alt="레벨 설명">
+
+중간에 데모 창이 나오면 가운데 버튼(여기서는 `git commit`)을 눌러 명령이 커밋 그래프를 어떻게 바꾸는지 봅니다. 오른쪽 그림에 새 커밋 `C2`가 생기고 `main*`이 따라 내려옵니다.
+
+<img src="https://github.com/user-attachments/assets/8e243281-8a5f-41d7-91d2-2fa97a61bf02" width="760" alt="데모 창">
+
+설명이 끝나면 레벨의 목표가 나옵니다. 체크 표시를 누르면 창이 닫히고 연습 화면이 됩니다.
+
+<img src="https://github.com/user-attachments/assets/8566f862-5a80-4d97-8cd1-6d4e531480e0" width="760" alt="레벨 시작 화면">
+
+왼쪽이 명령을 입력하는 터미널이고, 오른쪽이 지금 저장소 모양입니다. `목표 보기` 버튼을 누르면 만들어야 하는 모양이 오른쪽 분홍 창에 나옵니다.
+
+### 4단계. 명령어 입력하기
+
+왼쪽 아래 `<div align="center">
+
+# git-study
+
+**Learn Git Branching을 단계별로 풀며 정리한 Git 학습 노트**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Learn Git Branching](https://img.shields.io/badge/Learn_Git_Branching-1E90FF?style=flat-square)
+
+</div>
+
+> 2024년 3월 [Learn Git Branching](https://learngitbranching.js.org/?locale=ko)을 풀면서 단계마다 배운 명령어를 정리했습니다. 원격 저장소 첫 단계까지 진행했습니다.
+
+ 옆에 명령어를 입력하고 Enter를 누릅니다. 첫 레벨의 목표는 커밋 두 번입니다.
+
+```
+git commit
+```
+
+<img src="https://github.com/user-attachments/assets/525291d0-c3d4-4aff-9995-a986806d3644" width="760" alt="명령어 입력">
+
+한 번 입력하면 `C2` 커밋이 생깁니다. 분홍 창의 목표(`C3`까지)와 비교하면 하나가 더 필요합니다.
+
+<img src="https://github.com/user-attachments/assets/635cdb4b-1372-4d31-a48d-f0e228ea3fd1" width="760" alt="첫 번째 커밋 후">
+
+### 5단계. 레벨 통과
+
+`git commit`을 한 번 더 입력하면 목표와 같은 모양이 되면서 `해결 완료!!!`가 뜹니다.
+
+<img src="https://github.com/user-attachments/assets/cfee8065-b7ca-4d62-870e-43dbf4ead7c7" width="760" alt="해결 완료">
+
+몇 개의 명령으로 풀었는지, 모범 답안과 비교한 결과가 나옵니다. `확인`을 누르면 다음 레벨로 넘어갑니다.
+
+<img src="https://github.com/user-attachments/assets/f3fc514f-e093-49b5-ac28-3c32454d368b" width="760" alt="레벨 통과 결과">
+
+### 알아 두면 좋은 명령
+
+사이트 터미널에서만 쓰는 명령입니다.
+
+| 명령 | 하는 일 |
+|:--|:--|
+| `levels` | 레벨 선택 창 열기 |
+| `hint` | 현재 레벨 힌트 보기 |
+| `show goal` / `hide goal` | 목표 모양 보이기 / 숨기기 |
+| `undo` | 방금 입력한 명령 되돌리기 |
+| `reset` | 현재 레벨 처음 상태로 되돌리기 |
+| `show solution` | 모범 답안 보기 |
+
+진행 상황은 브라우저에 저장되므로 같은 브라우저로 다시 들어오면 이어서 할 수 있습니다.
+
+---
+
 ## 목차
 
 | 단계 | 다룬 내용 |
